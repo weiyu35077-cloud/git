@@ -1,0 +1,4 @@
+# git
+
+Repository initialized.
+
